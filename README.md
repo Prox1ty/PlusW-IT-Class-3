@@ -2,7 +2,7 @@
 
 A responsive single-page developer portfolio for **Muaaz Tariq**, built with static HTML, CSS and JavaScript and served by Nginx on an AWS EC2 Ubuntu instance. It was built as a lab exercise in deploying static websites to EC2.
 
-**Live demo:** http://3.25.167.220/
+LinkedIn post: https://lnkd.in/p/dkCGvHcZ
 
 ![Portfolio hero section](docs/screenshots/hero-light.png)
 
