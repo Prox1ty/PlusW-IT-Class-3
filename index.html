@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muaaz Tariq — Portfolio</title>
+  <meta name="description" content="Portfolio of Muaaz Tariq, computer science student and full stack developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <script>
+    /* Apply saved or system theme before paint to avoid a flash */
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <nav class="container nav-inner" aria-label="Main navigation">
+      <a href="#home" class="logo">MT<span>.</span></a>
+      <div class="nav-right">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 class="hero-title">Muaaz Tariq</h1>
+        <p class="hero-subtitle">
+          CS student &amp; full stack developer building
+          <span class="typed" id="typed">efficient</span> software, from the system up.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View my work</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo reveal">
+          <div class="photo-frame">
+            <span>MT</span>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <h2 class="section-title">About me</h2>
+          <p>
+            I'm a computer science student and full stack developer with a
+            strong interest in designing efficient, well-structured systems,
+            from the data layer and backend architecture through to a clean,
+            responsive interface.
+          </p>
+          <p>
+            I also take part in competitive programming, which keeps my
+            problem-solving sharp and shapes how I think about algorithms,
+            complexity and performance in real-world code.
+          </p>
+          <ul class="skills">
+            <li>MongoDB</li>
+            <li>Express</li>
+            <li>React</li>
+            <li>Node.js</li>
+            <li>TypeScript</li>
+            <li>C++</li>
+            <li>Linux</li>
+            <li>Docker</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal">Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-thumb">01</div>
+            <div class="project-body">
+              <h3>ComplAI</h3>
+              <p>An AI compliance assistant for banks. It compares draft policies against regulatory text and produces a gap report with cited sources and suggested rewrites, using hybrid vector and keyword search.</p>
+              <ul class="tags"><li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>Docker</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/Prox1ty/ComplAI" target="_blank" rel="noopener" aria-label="Code of ComplAI">Code →</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb">02</div>
+            <div class="project-body">
+              <h3>Real-time Messaging App</h3>
+              <p>A chat application with JWT cookie authentication, room-based conversations and live message delivery over WebSockets.</p>
+              <ul class="tags"><li>TypeScript</li><li>React</li><li>Express</li><li>MongoDB</li><li>Socket.IO</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/Prox1ty/TS-MessagingApp" target="_blank" rel="noopener" aria-label="Code of Real-time Messaging App">Code →</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb">03</div>
+            <div class="project-body">
+              <h3>Kiroku</h3>
+              <p>A Chrome/Edge extension for instant word lookups with definitions, synonyms and examples, plus one-click Anki flashcard export with duplicate detection.</p>
+              <ul class="tags"><li>JavaScript</li><li>IndexedDB</li><li>Manifest V3</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/Prox1ty/Kiroku" target="_blank" rel="noopener" aria-label="Code of Kiroku">Code →</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb">04</div>
+            <div class="project-body">
+              <h3>Tourify</h3>
+              <p>A tour discovery site with search, multi-criteria filters and persistent favourites, built as a responsive single-page app.</p>
+              <ul class="tags"><li>React</li><li>Tailwind CSS</li><li>React Router</li><li>Framer Motion</li></ul>
+              <div class="project-links">
+                <a href="https://tourify-tour-booking-website.vercel.app" target="_blank" rel="noopener" aria-label="Live demo of Tourify">Live demo →</a>
+                <a href="https://github.com/Prox1ty/Tourify-Tour-booking-website" target="_blank" rel="noopener" aria-label="Code of Tourify">Code →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-wrap">
+        <h2 class="section-title reveal">Contact</h2>
+        <p class="contact-intro reveal">
+          Open to internships, collaborations and interesting projects. Send me a message or reach out on <a href="https://www.linkedin.com/in/muaaz-tariq-359715367/" target="_blank" rel="noopener" class="inline-link">LinkedIn</a>.
+        </p>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required />
+              <small class="error" aria-live="polite"></small>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required />
+              <small class="error" aria-live="polite"></small>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" />
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Background tree: grows as the page is scrolled -->
+  <div class="growth" aria-hidden="true">
+    <svg class="tree" id="tree" viewBox="0 0 1000 1000" preserveAspectRatio="xMaxYMax meet"></svg>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Muaaz Tariq. All rights reserved.</p>
+      <ul class="socials">
+        <li><a href="https://github.com/Prox1ty" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/muaaz-tariq-359715367/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
